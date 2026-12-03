@@ -1,1 +1,1 @@
-{"code":68,"ver":"1.9.9","apk":"https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger067.apk","sha256":"bf18a4a58e83805f1ef4bd9340e28c21c7d6d87eac6197b819ff9ccf03a1b794","notes":"km를 말로 넣을 때 숫자를 어떻게 섞어 말해도 알아듣습니다 (기수·한 자리씩·끊어 읽기·아라비아·영어). 들은 말을 고쳐 [들은 말 적용]."}
+{"code": 69, "ver": "1.9.10", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger068.apk", "sha256": "4b4883ec6cf5e26203ba3b997a56f9cc632767df3fa5df94f21fec1c924d2d65", "notes": "맨 위 [📌 바탕화면 바로가기]: 켤 때 같이 시작·홈 화면 아이콘 등을 체크로 골라 만들기."}
