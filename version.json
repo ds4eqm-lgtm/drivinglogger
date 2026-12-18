@@ -1,1 +1,1 @@
-{"code": 85, "ver": "Ver 0.84", "show": "Ver 0.84", "key": "1.9.26", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger084.apk", "sha256": "ed5e0ea3b68c4bfeea888e5dbd0237a0e3197af4d605776c12d4d4123dab3aa9", "notes": "10분 이하 운행은 운행기록부에 넣지 않음"}
+{"code": 86, "ver": "Ver 0.85", "show": "Ver 0.85", "key": "1.9.27", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger085.apk", "sha256": "983fb1128be7259d6774eb60fefe0970cb7097d44a7f65fe96e8c9c519baaa3b", "notes": "연료 남은 양 기록을 새벽 일정 읽어 주기 앱에 알려 줌"}
