@@ -1,1 +1,1 @@
-{"code": 84, "ver": "Ver 0.83", "show": "Ver 0.83", "key": "1.9.25", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger083.apk", "sha256": "266656880d55a9d0a0daa6232d0fae611d70d8073c2d8865a5a12a75d42420c1", "notes": "주행 없는 연결(차에 타기만 함)은 운행기록부에 넣지 않음"}
+{"code": 85, "ver": "Ver 0.84", "show": "Ver 0.84", "key": "1.9.26", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger084.apk", "sha256": "ed5e0ea3b68c4bfeea888e5dbd0237a0e3197af4d605776c12d4d4123dab3aa9", "notes": "10분 이하 운행은 운행기록부에 넣지 않음"}
