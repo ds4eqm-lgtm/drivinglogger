@@ -1,1 +1,1 @@
-{"code": 88, "ver": "Ver 0.87", "show": "Ver 0.87", "key": "1.9.29", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger087.apk", "sha256": "9f92ba522a42790e4e52f106ba796dcde1726d5aa9134aa5313a3835c8c9c585", "notes": "2km 이하 짧은 운행은 앞 운행에 붙여 기록"}
+{"code": 89, "ver": "Ver 0.88", "show": "Ver 0.88", "key": "1.9.30", "apk": "https://raw.githubusercontent.com/ds4eqm-lgtm/drivinglogger/main/drivinglogger088.apk", "sha256": "cbebb76e5d45ad1600d93f23fcd0d4316d6ec1e648bdf47ff0be83008e608dac", "notes": "업데이트해도 관리자 비밀번호 다시 묻지 않기, 지문 그대로"}
